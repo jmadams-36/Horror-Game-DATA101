@@ -1,0 +1,391 @@
+{
+  "name": "Facility",
+  "size": [
+    40,
+    30
+  ],
+  "chunk_size": 32,
+  "spawn": {
+    "x": 20.0,
+    "y": 27.0,
+    "angle_deg": -90
+  },
+  "textures": {
+    "brick": {
+      "generator": "brick",
+      "args": {
+        "base": [
+          150,
+          60,
+          50
+        ],
+        "mortar": [
+          70,
+          65,
+          60
+        ]
+      }
+    },
+    "concrete": {
+      "generator": "stone",
+      "args": {
+        "base": [
+          128,
+          128,
+          134
+        ]
+      }
+    },
+    "lab_tile": {
+      "generator": "tiles",
+      "args": {
+        "a": [
+          50,
+          90,
+          150
+        ],
+        "b": [
+          70,
+          120,
+          190
+        ]
+      }
+    },
+    "wood": {
+      "generator": "planks",
+      "args": {
+        "base": [
+          140,
+          100,
+          60
+        ]
+      }
+    },
+    "hedge": {
+      "generator": "hedge",
+      "args": {}
+    },
+    "metal": {
+      "generator": "metal",
+      "args": {}
+    },
+    "riser": {
+      "generator": "riser",
+      "args": {}
+    },
+    "shutter": {
+      "generator": "door",
+      "args": {}
+    },
+    "window": {
+      "generator": "window",
+      "args": {}
+    }
+  },
+  "floors": {
+    "grass": null,
+    "pavement": [
+      128,
+      128,
+      134
+    ],
+    "concrete": [
+      118,
+      121,
+      128
+    ],
+    "carpet": [
+      140,
+      46,
+      52
+    ],
+    "lab": [
+      158,
+      182,
+      192
+    ],
+    "deck": [
+      74,
+      90,
+      118
+    ]
+  },
+  "roles": {
+    "riser": "riser",
+    "door": "shutter",
+    "lintel": "metal",
+    "edge": "hedge"
+  },
+  "roof_color": [
+    84,
+    88,
+    100
+  ],
+  "legend": {
+    "1": {
+      "kind": "wall",
+      "texture": "brick"
+    },
+    "2": {
+      "kind": "wall",
+      "texture": "concrete"
+    },
+    "3": {
+      "kind": "wall",
+      "texture": "lab_tile"
+    },
+    "4": {
+      "kind": "wall",
+      "texture": "wood"
+    },
+    "5": {
+      "kind": "wall",
+      "texture": "hedge"
+    },
+    "6": {
+      "kind": "wall",
+      "texture": "metal"
+    },
+    "9": {
+      "kind": "wall",
+      "texture": "window"
+    },
+    ",": {
+      "kind": "floor",
+      "floor": "grass",
+      "map_color": [
+        24,
+        70,
+        36,
+        120
+      ]
+    },
+    ":": {
+      "kind": "floor",
+      "floor": "pavement",
+      "map_color": [
+        24,
+        70,
+        36,
+        120
+      ]
+    },
+    ".": {
+      "kind": "floor",
+      "floor": "concrete",
+      "roof": true
+    },
+    "r": {
+      "kind": "floor",
+      "floor": "carpet",
+      "roof": true
+    },
+    "l": {
+      "kind": "floor",
+      "floor": "lab",
+      "roof": true
+    },
+    "P": {
+      "kind": "floor",
+      "floor": "deck",
+      "height": 0.4,
+      "roof": true,
+      "map_color": [
+        90,
+        115,
+        170,
+        200
+      ]
+    },
+    "a": {
+      "kind": "floor",
+      "floor": "concrete",
+      "height": 0.1,
+      "roof": true,
+      "spawnable": false,
+      "map_color": [
+        230,
+        200,
+        90,
+        230
+      ]
+    },
+    "b": {
+      "kind": "floor",
+      "floor": "concrete",
+      "height": 0.2,
+      "roof": true,
+      "spawnable": false,
+      "map_color": [
+        230,
+        200,
+        90,
+        230
+      ]
+    },
+    "c": {
+      "kind": "floor",
+      "floor": "concrete",
+      "height": 0.3,
+      "roof": true,
+      "spawnable": false,
+      "map_color": [
+        230,
+        200,
+        90,
+        230
+      ]
+    },
+    "d": {
+      "kind": "floor",
+      "floor": "concrete",
+      "height": 0.4,
+      "roof": true,
+      "spawnable": false,
+      "map_color": [
+        230,
+        200,
+        90,
+        230
+      ]
+    },
+    "D": {
+      "kind": "door",
+      "floor": "concrete",
+      "roof": true,
+      "map_color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "pickup_zones": [
+    {
+      "rect": [
+        15,
+        6,
+        24,
+        8
+      ],
+      "count": 3
+    },
+    {
+      "rect": [
+        9,
+        6,
+        13,
+        10
+      ],
+      "count": 1
+    },
+    {
+      "rect": [
+        9,
+        12,
+        13,
+        16
+      ],
+      "count": 1
+    },
+    {
+      "rect": [
+        9,
+        18,
+        13,
+        21
+      ],
+      "count": 2
+    },
+    {
+      "rect": [
+        26,
+        6,
+        30,
+        11
+      ],
+      "count": 2
+    },
+    {
+      "rect": [
+        26,
+        13,
+        30,
+        18
+      ],
+      "count": 1
+    },
+    {
+      "rect": [
+        26,
+        20,
+        30,
+        21
+      ],
+      "count": 1
+    },
+    {
+      "rect": [
+        15,
+        9,
+        24,
+        21
+      ],
+      "count": 4
+    },
+    {
+      "rect": [
+        1,
+        23,
+        38,
+        28
+      ],
+      "count": 2
+    },
+    {
+      "rect": [
+        1,
+        5,
+        6,
+        22
+      ],
+      "count": 1
+    },
+    {
+      "rect": [
+        33,
+        5,
+        38,
+        22
+      ],
+      "count": 1
+    },
+    {
+      "rect": [
+        1,
+        1,
+        38,
+        3
+      ],
+      "count": 1
+    }
+  ],
+  "pickup_colors": [
+    [
+      255,
+      200,
+      60
+    ],
+    [
+      80,
+      200,
+      255
+    ],
+    [
+      255,
+      90,
+      160
+    ]
+  ]
+}

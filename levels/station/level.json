@@ -1,0 +1,244 @@
+{
+  "name": "Station",
+  "size": [
+    64,
+    48
+  ],
+  "chunk_size": 32,
+  "lighting": "dark",
+  "spawn": {
+    "x": 5.0,
+    "y": 22.5,
+    "angle_deg": 0
+  },
+  "textures": {
+    "concrete": {
+      "generator": "stone",
+      "args": {
+        "base": [
+          120,
+          122,
+          128
+        ]
+      }
+    },
+    "metal": {
+      "generator": "metal",
+      "args": {}
+    },
+    "riser": {
+      "generator": "riser",
+      "args": {}
+    },
+    "shutter": {
+      "generator": "door",
+      "args": {}
+    }
+  },
+  "floors": {
+    "concrete": [
+      96,
+      99,
+      106
+    ],
+    "carpet": [
+      120,
+      44,
+      48
+    ]
+  },
+  "roles": {
+    "riser": "riser",
+    "door": "shutter",
+    "lintel": "metal",
+    "edge": "concrete"
+  },
+  "roof_color": [
+    58,
+    60,
+    68
+  ],
+  "legend": {
+    "1": {
+      "kind": "wall",
+      "texture": "concrete"
+    },
+    "2": {
+      "kind": "wall",
+      "texture": "metal"
+    },
+    ".": {
+      "kind": "floor",
+      "floor": "concrete",
+      "roof": true
+    },
+    "o": {
+      "kind": "floor",
+      "floor": "carpet",
+      "roof": true
+    },
+    "D": {
+      "kind": "door",
+      "floor": "concrete",
+      "roof": true,
+      "map_color": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  },
+  "entities": [
+    {
+      "type": "npc",
+      "name": "Mara",
+      "x": 3.0,
+      "y": 21.5,
+      "tasks": [
+        "Reset breaker C",
+        "Drain pump 2",
+        "Swap filter 4",
+        "Log boiler pressure",
+        "Reseat coolant valve"
+      ]
+    },
+    {
+      "type": "npc",
+      "name": "Tobin",
+      "x": 3.0,
+      "y": 24.5,
+      "tasks": [
+        "Patch conduit 7",
+        "Restart server rack B",
+        "Clear vent 3",
+        "Refill generator",
+        "Test alarm panel"
+      ]
+    },
+    {
+      "type": "npc",
+      "name": "Elise",
+      "x": 3.0,
+      "y": 26.5,
+      "tasks": [
+        "Seal hatch 12",
+        "Calibrate sensor 5",
+        "Replace fuse bank A",
+        "Bleed steam line",
+        "Lock records cage"
+      ]
+    },
+    {
+      "type": "machine",
+      "id": "m1",
+      "x": 3.5,
+      "y": 8.5
+    },
+    {
+      "type": "machine",
+      "id": "m2",
+      "x": 3.5,
+      "y": 38.5
+    },
+    {
+      "type": "machine",
+      "id": "m3",
+      "x": 60.5,
+      "y": 8.5
+    },
+    {
+      "type": "machine",
+      "id": "m4",
+      "x": 60.5,
+      "y": 38.5
+    },
+    {
+      "type": "machine",
+      "id": "m5",
+      "x": 33.0,
+      "y": 44.5
+    },
+    {
+      "type": "checklist",
+      "x": 33.0,
+      "y": 3.5
+    },
+    {
+      "type": "office",
+      "rect": [
+        2,
+        20,
+        6,
+        27
+      ],
+      "door": [
+        7,
+        24
+      ]
+    },
+    {
+      "type": "exit",
+      "door": [
+        56,
+        24
+      ],
+      "rect": [
+        57,
+        23,
+        60,
+        25
+      ]
+    },
+    {
+      "type": "waypoint",
+      "x": 9.0,
+      "y": 9.0
+    },
+    {
+      "type": "waypoint",
+      "x": 25.0,
+      "y": 9.0
+    },
+    {
+      "type": "waypoint",
+      "x": 41.0,
+      "y": 9.0
+    },
+    {
+      "type": "waypoint",
+      "x": 55.0,
+      "y": 9.0
+    },
+    {
+      "type": "waypoint",
+      "x": 55.0,
+      "y": 39.0
+    },
+    {
+      "type": "waypoint",
+      "x": 41.0,
+      "y": 39.0
+    },
+    {
+      "type": "waypoint",
+      "x": 25.0,
+      "y": 39.0
+    },
+    {
+      "type": "waypoint",
+      "x": 9.0,
+      "y": 39.0
+    },
+    {
+      "type": "waypoint",
+      "x": 25.0,
+      "y": 24.0
+    },
+    {
+      "type": "waypoint",
+      "x": 41.0,
+      "y": 24.0
+    }
+  ]
+}
